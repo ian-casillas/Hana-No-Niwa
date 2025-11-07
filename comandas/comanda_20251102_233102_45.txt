@@ -1,0 +1,17 @@
+HANA NO NIWA - COMANDA
+Fecha: 2025-11-02 23:31:02
+Mesero:
+Guillermo Mondragon Anaya
+(ID: 01)
+Mesa: 6
+Ubicación: Restaurante
+Teléfono: 777-123-4567
+-------------------------
+1 x Gyozas
+Costo Unitario: $ 45.00
+Subtotal: $ 45.00
+
+
+-------------------------
+TOTAL: $ 45.00
+ID Orden: 45

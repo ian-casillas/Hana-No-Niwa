@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* === HEADER === */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: url('../img/header_bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFE9EF;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    z-index: 100;
+}
+
+.header .overlay {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.4);
+    top: 0;
+    left: 0;
+}
+
+.header h1 {
+    position: relative;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+.contenedor_principal {
+    margin-top: 130px;
+    margin-bottom: 100px;
+    padding: 20px;
+}
+
+.titulo_menu {
+    text-align: center;
+    font-size: 2rem;
+    color: #002400;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    color: #273B09;
+    margin: 15px 0;
+    font-size: 1.4rem;
+}
+
+/* === TARJETAS DE CATEGORÍA === */
+.contenedor_categoria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #FFE9EF;
+    border-radius: 16px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    border-radius: 12px;
+    background-color: #FFC9D7;
+    object-fit: cover;
+}
+
+.card button {
+    margin-top: 10px;
+    background-color: #FC809F;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: background 0.3s;
+}
+
+.card button a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.card button:hover {
+    background-color: #FF9CB5;
+}
+
+/* === FOOTER FIJO === */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background-color: #7b904b;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 3px solid #FC809F;
+    z-index: 100;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: #BBCF8D;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-item i {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.nav-item.active,
+.nav-item:hover {
+    color: #FF9CB5;
+}
+
+/* === MENÚ DESPLEGABLE (ACCIONES) === */
+.menu-acciones ul {
+    position: absolute;
+    bottom: 85px;
+    background-color: #273B09; /* mismo color que el original */
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 160px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    z-index: 9999; /* para que quede encima del footer */
+}
+
+/* Mostrar cuando el atributo hidden está quitado */
+.menu-acciones ul:not([hidden]) {
+    display: block;
+}
+
+/* Cada opción del menú */
+.menu-acciones ul li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Último elemento sin borde inferior */
+.menu-acciones ul li:last-child {
+    border-bottom: none;
+}
+
+/* Enlaces dentro del menú */
+.menu-acciones ul li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.9rem;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Efecto hover */
+.menu-acciones ul li a:hover {
+    background-color: #58641D;
+    color: #FF9CB5;
+}
+
+/* Ajuste general del botón de acciones */
+.menu-acciones {
+    position: relative;
+}
+
+.menu-acciones i {
+    transition: transform 0.3s ease;
+}
+
+/* Pequeña animación cuando se despliega */
+.menu-acciones ul:not([hidden]) ~ i {
+    transform: rotate(90deg);
+}
+
+/* === RESPONSIVIDAD === */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.6rem;
+    }
+
+    .contenedor_categoria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .nav-item i {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 90px;
+    }
+
+    .contenedor_categoria {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        height: 65px;
+    }
+
+    .nav-item span {
+        font-size: 0.7rem;
+    }
+}
+
+.menu-acciones .dropdown {
+    z-index: 9999;
+    /* asegurar que quede encima del footer y otros elementos */
+    -webkit-tap-highlight-color: transparent;
+    /* mejor experiencia en móviles */
+}
+
+/* la clase .show ya controla la visibilidad, asegúrate de tenerla */
+.menu-acciones .dropdown.show {
+    display: block;
+}

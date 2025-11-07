@@ -1,0 +1,66 @@
+[
+    {
+        "id": "E01",
+        "category": "Entradas",
+        "name": "Gyozas",
+        "price": 45.00,
+        "image": "../img/entradas/gyonzas.jpeg",
+        "ingredients": "Carne de cerdo, repollo, cebolla de verdeo, jengibre, salsa de soya"
+    },
+    {
+        "id": "P01",
+        "category": "Platillos Fuertes",
+        "name": "Ramen Tonkotsu",
+        "price": 110.00,
+        "image": "../img/platillos_fuertes/ramen_tonkotsu.jpg",
+        "ingredients": "Caldo de cerdo, fideos, huevo, cebollín, chashu"
+    },
+    {
+        "id": "PS01",
+        "category": "Postres",
+        "name": "Helado de Marácuya",
+        "price": 45.00,
+        "image": "../img/postres/helado_maracuya.jpg",
+        "ingredients": "Pulpa de maracuya, agua, azucar y la sustancia x"
+    },
+    {
+        "id": "S01",
+        "category": "Sushi",
+        "name": "Sushi de pescado",
+        "price": 250.00,
+        "image": "../img/sushis/sushi_pescado.webp",
+        "ingredients": "Pescado, arroz, alga, pollo"
+    },
+    {
+        "id": "PA01",
+        "category": "Paquetes",
+        "name": "Paque de sushi con una bebida de cilantro",
+        "price": 300.00,
+        "image": "../img/paquetes/paquete1.jpg",
+        "ingredients": "Pescado, arroz, alga, pollo, agua, cilantro, azucar y muchos colores"
+    },
+    {
+        "id": "B01",
+        "category": "Aguas Frescas",
+        "name": "Agua de naranja",
+        "price": 50.00,
+        "image": "../img/aguas_frescas/agua_naranja.jpg",
+        "ingredients": "Agua, naranjas"
+    },
+    {
+        "id": "BA01",
+        "category": "Bebidas Alcoholicas",
+        "name": "Margarita",
+        "price": 70.00,
+        "image": "../img/bebidas_alcoholicas/margarita.jpg",
+        "ingredients": "Tequila, licor de naranja, sal"
+    },
+    {
+        "id": "BT01",
+        "category": "Bebidas Tradicionales",
+        "name": "Soju",
+        "price": 95.00,
+        "image": "../img/bebidas_tradicionales/soju.jpg",
+        "ingredients": "Arroz, trigo, cebada"
+    }
+]

@@ -1,0 +1,17 @@
+HANA NO NIWA - COMANDA
+Fecha: 2025-11-02 16:32:09
+Mesero:
+Guillermo Mondragon Anaya
+(ID: 01)
+Mesa: 6
+Ubicación: Restaurante
+Teléfono: 777-123-4567
+-------------------------
+1 x Ramen Tonkotsu
+Costo Unitario: $ 110.00
+Subtotal: $ 110.00
+
+
+-------------------------
+TOTAL: $ 110.00
+ID Orden: 46

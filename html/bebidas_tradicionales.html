@@ -1,0 +1,51 @@
+<!--COPIAR DESDE AQUI-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Categoría - Hana No Niwa</title>
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Hana No Niwa</h1>
+    </header>
+
+    <main class="main">
+        <h2 class="section-title" id="cat-title">Bebidas Tradicionales</h2>
+        <div id="grid" class="grid"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="nav-item" onclick="window.location.href='pagina_principal.php'">
+            <i class="fa-solid fa-house"></i>
+            <span>Inicio</span>
+        </div>
+        <div class="nav-item" onclick="window.location.href='../php/cuenta.php'">
+            <i class="fa-solid fa-user"></i>
+            <span>Cuenta</span>
+        </div>
+        <div class="nav-item" onclick="window.location.href='carrito.php'">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Pedidos</span>
+        </div>
+
+        <div class="nav-item menu-acciones" onclick="menu.hidden^=1">
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+            <span>Acciones</span>
+            <ul id="menu" hidden>
+                <li><a href="../php/historial.php">Historial</a></li>
+                <li><a href="../php/borrar.php">Borrar pedido</a></li>
+                <li><a href="../php/admin.php">ADMIN</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="../js/bebidas_tradicionales.js"></script>
+</body>
+
+</html>
+<!--COPIAR DESDE AQUI-->

@@ -1,0 +1,7 @@
+==============================
+🗑️  PEDIDO ELIMINADO
+==============================
+ID del pedido eliminado: 44
+Mesero: Guillermo Mondragon Anaya (ID: 01)
+Fecha de eliminación: 2025-11-02 23:32:44
+==============================
